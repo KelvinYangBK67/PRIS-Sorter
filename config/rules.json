@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "default_date_fallback": "mtime",
+  "rules": [
+    {
+      "name": "Phone Camera",
+      "enabled": true,
+      "filename_prefix": "IMG_",
+      "filename_contains": [],
+      "extensions": [".jpg", ".jpeg", ".png", ".mp4"],
+      "source_path_contains": [],
+      "target_base_dir": "D:\\Media\\Personal\\Camera\\Phone",
+      "date_source": "filename_or_mtime",
+      "date_output_format": "%Y\\%m"
+    }
+  ]
+}
