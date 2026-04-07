@@ -9,7 +9,9 @@
 
 ## 中文
 
-PRIS 是一個以 Windows 為主的一鍵檔案整理工具，提供簡單 GUI。`r`n`r`n本工程使用 Codex 協助開發。
+PRIS 是一個以 Windows 為主的一鍵檔案整理工具，提供簡單 GUI。
+
+本工程使用 Codex 協助開發。
 
 ### V1 目標
 
@@ -80,7 +82,9 @@ scripts\build_exe_cxfreeze.bat
 
 ## English
 
-PRIS is a Windows-first one-click file sorting tool with a simple GUI.`r`n`r`nThis project is developed with assistance from Codex.
+PRIS is a Windows-first one-click file sorting tool with a simple GUI.
+
+This project is developed with assistance from Codex.
 
 ### V1 Goal
 
@@ -148,4 +152,5 @@ Filename date parser supports common patterns like:
 
 1. `IMG_20260121_211623.jpg` -> `2026/01`
 2. `photo_2026-01-21.png` -> `2026/01`
+
 
