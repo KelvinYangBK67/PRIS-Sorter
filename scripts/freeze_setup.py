@@ -1,4 +1,12 @@
+﻿from pathlib import Path
+import tomllib
+
 from cx_Freeze import Executable, setup
+
+
+ROOT = Path(__file__).resolve().parents[1]
+with (ROOT / "pyproject.toml").open("rb") as f:
+    project_version = tomllib.load(f)["project"]["version"]
 
 build_exe_options = {
     "packages": ["tkinter", "tkinter.scrolledtext"],
@@ -8,7 +16,7 @@ build_exe_options = {
 
 setup(
     name="PRIS-Sorter",
-    version="0.1.0",
+    version=project_version,
     description="PRIS V1 file sorter",
     options={"build_exe": build_exe_options},
     executables=[

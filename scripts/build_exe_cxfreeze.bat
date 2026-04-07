@@ -12,7 +12,7 @@ if errorlevel 1 (
   exit /b 1
 )
 
-echo [INFO] Running cx_Freeze build...
+echo [INFO] Building folder + zip (no standalone versioned exe)...
 powershell -NoProfile -ExecutionPolicy Bypass -File ".\scripts\build_exe_cxfreeze.ps1"
 set "EC=%ERRORLEVEL%"
 
@@ -24,7 +24,9 @@ if not "%EC%"=="0" (
 )
 
 echo [OK] Build completed.
-echo [OK] EXE: dist\PRIS-Sorter-cxfreeze\PRIS-Sorter.exe
+echo [OK] Folder: dist\PRIS-Sorter-cxfreeze
+for /f %%v in ('".\.venv\Scripts\python.exe" -c "import tomllib, pathlib; p=pathlib.Path(''pyproject.toml''); print(tomllib.loads(p.read_text(encoding=''utf-8''))[''project''][''version''])"') do set VER=%%v
+echo [OK] ZIP: dist\PRIS-Sorter-v%VER%-cxfreeze.zip
 
 popd >nul
 pause
