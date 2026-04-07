@@ -1,13 +1,22 @@
 {
   "version": 1,
   "default_date_fallback": "mtime",
+  "language": "zh-TW",
+  "default_target_dir": "",
+  "cleanup_empty_dirs": false,
+  "unmatched_policy": "skip",
+  "unmatched_custom_name": "misc",
   "rules": [
     {
       "name": "Phone Camera",
       "enabled": true,
+      "use_filename_prefix": true,
       "filename_prefix": "IMG_",
+      "use_filename_contains": false,
       "filename_contains": [],
+      "use_extensions": true,
       "extensions": [".jpg", ".jpeg", ".png", ".mp4"],
+      "use_source_path_contains": false,
       "source_path_contains": [],
       "target_base_dir": "D:\\Media\\Personal\\Camera\\Phone",
       "date_source": "filename_or_mtime",
