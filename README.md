@@ -154,3 +154,9 @@ Filename date parser supports common patterns like:
 2. `photo_2026-01-21.png` -> `2026/01`
 
 
+
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](./LICENSE).
+
